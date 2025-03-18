@@ -1,7 +1,18 @@
 # OOP terminology
 
 ## 1.Class
-Class is a user defined data type that acts as a blueprint for creating objects. It encapsulates data members (variables) and member functions (methods) that operate on the data.
+A class is a blueprint or template for creating objects. It defines the attributes (data members) and behaviors (member functions) that the objects of that class will have. A class provides structure and encapsulation in object-oriented programming.
+Example:
+```cpp
+class Car {
+public:
+    string brand;
+    int year;
+
+    void display() {
+        cout << "Brand: " << brand << ", Year: " << year << endl;
+    }
+};
 
 
 
