@@ -25,6 +25,20 @@ public:
 };
 
 int Student::count = 0;
+```
+
+## 3.Constructor
+A constructor is a special member function that is automatically called when an object is created. It initializes the object’s attributes.
+Example:
+```cpp
+class Person {
+public:
+    string name;
+
+    Person() {
+        cout << "Constructor called!" << endl;
+    }
+};
 
 
 
