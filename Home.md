@@ -39,6 +39,64 @@ public:
         cout << "Constructor called!" << endl;
     }
 };
+```
+
+## 4.Default Constructor
+A default constructor is a constructor that takes no arguments and provides default values to object attributes.
+Example:
+```cpp
+class Animal {
+public:
+    Animal() {
+        cout << "Default constructor called." << endl;
+    }
+};
+```
+
+## 5.Parameterized Constructor
+A parameterized constructor is a constructor that accepts arguments to initialize an object with specific values.
+Example:
+```cpp
+class Car {
+public:
+    string model;
+    int year;
+
+    Car(string m, int y) {  // Parameterized constructor
+        model = m;
+        year = y;
+    }
+};
+```
+
+## 6.Copy Constructor
+A copy constructor is used to create a new object as a copy of an existing object. It initializes an object using another object of the same class.
+Example:
+```cpp
+class Book {
+public:
+    string title;
+
+    Book(string t) {
+        title = t;
+    }
+
+    Book(const Book &b) {  // Copy constructor
+        title = b.title;
+    }
+};
+```
+
+## 7.Data Member
+A data member is a variable that belongs to a class. It holds the attributes or properties of an object.
+Example:
+```cpp
+class Laptop {
+public:
+    string brand;  // Data member
+    int price;
+};
+
 
 
 
